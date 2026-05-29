@@ -37,6 +37,12 @@ const examples = [
     code: "https://github.com/shadcn/ui/tree/main/apps/v4/app/(app)/examples/rtl",
     hidden: false,
   },
+  {
+    name: "ComplianceScape",
+    href: "/examples/compliancescape",
+    code: "https://github.com/shadcn/ui/tree/main/apps/v4/app/(app)/examples/compliancescape",
+    hidden: false,
+  },
 ]
 
 export function ExamplesNav({
